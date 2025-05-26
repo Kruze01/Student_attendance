@@ -1,0 +1,4 @@
+For better learning experience, please explore the files as follows:
+createAccrountPage.html -> loginPage.html -> attendancePage.html
+
+Class Attendance Keys are attached at the bottom of ...... file.(Default Attendance keys: 'ffff')

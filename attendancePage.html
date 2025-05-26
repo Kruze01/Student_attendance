@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="attendancePageCSS.css">
+  <link rel="icon" href="https://leoseo.altervista.org/wp-content/uploads/2025/03/ui-ux.png">
+  <title>Student Attendance Overview</title>
+</head>
+<body>
+    <header>
+      <div class="profile-container">
+        <div id="studentName">Student Name</div>
+        <div id="attendance-percentage">Attendance: 0%</div>
+      </div>
+      <div id="quote-text">
+        <p>Learning is a lifelong journey.</p>
+        <p>You can have fun along the way, so why would you run away?</p>
+      </div>
+      <div id="schoolName">UIUX Academy</div>
+    </header>
+
+    <main>
+      <table>
+        <thead>
+          <tr>
+            <th>Topic</th>
+            <th>Date</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr id="day1">
+            <td class="topic">HTML Day-1</td>
+            <td class="date">January 1, 2025</td>
+            <td class="status">
+              <p id="statusDay1">Absent</p>
+              <button id="btn1">Submit</button>
+            </td>
+          </tr>
+
+          <tr id="day2">
+            <td class="topic">HTML Day-2</td>
+            <td class="date">January 2, 2025</td>
+            <td class="status">
+              <p id="statusDay2">Absent</p>
+              <button id="btn2">Submit</button>
+            </td>
+          </tr>
+
+          <tr id="day3">
+            <td class="topic">HTML Day-3</td>
+            <td class="date">January 3, 2025</td>
+            <td class="status">
+              <p id="statusDay3">Absent</p>
+              <button id="btn3">Submit</button>
+            </td>
+          </tr>
+
+          <tr id="day4">
+            <td class="topic">CSS Day-1</td>
+            <td class="date">January 4, 2025</td>
+            <td class="status">
+              <p id="statusDay4">Absent</p>
+              <button id="btn4">Submit</button>
+            </td>
+          </tr>
+
+          <tr id="day5">
+            <td class="topic">CSS Day-2</td>
+            <td class="date">January 5, 2025</td>
+            <td class="status">
+              <p id="statusDay5">Absent</p>
+              <button id="btn5">Submit</button>
+            </td>
+          </tr>
+
+          <tr id="day6">
+            <td class="topic">CSS Day-3</td>
+            <td class="date">January 6, 2025</td>
+            <td class="status">
+              <p id="statusDay6">Absent</p>
+              <button id="btn6">Submit</button>
+            </td>
+          </tr>
+
+          <tr id="day7">
+            <td class="topic">JavaScript Day-1</td>
+            <td class="date">January 7, 2025</td>
+            <td class="status">
+              <p id="statusDay7">Absent</p>
+              <button id="btn7">Submit</button>
+            </td>
+          </tr>
+
+          <tr id="day8">
+            <td class="topic">JavaScript Day-2</td>
+            <td class="date">January 8, 2025</td>
+            <td class="status">
+              <p id="statusDay8">Absent</p>
+              <button id="btn8">Submit</button>
+            </td>
+          </tr>
+
+          <tr id="day9">
+            <td class="topic">JavaScript Day-3</td>
+            <td class="date">January 9, 2025</td>
+            <td class="status">
+              <p id="statusDay9">Absent</p>
+              <button id="btn9">Submit</button>
+            </td>
+          </tr>
+
+          <tr id="day10">
+            <td class="topic">Final Presentation</td>
+            <td class="date">January 10 , 2025</td>
+            <td class="status">
+              <p id="statusDay10">Absent</p>
+              <button id="btn10">Submit</button>
+            </td>
+        </tbody>
+      </table>
+    </main>
+
+    <p id="warning">Note: You must have at least 80% of attendance rate to pass the module.</p>
+
+    <div id="logout">
+      <button type="button" id="logout-btn" title="Log Out">Log Out</button>
+    </div>
+
+    <footer>
+      <p>&copy; All Copyright Reserved.</p>
+      <p style="text-decoration: underline;">
+        Disclaimer: We do not own any image used in this webpage.
+        Credit to the right owners.
+      </p>
+    </footer>
+
+  <script src="attendancePageScript.js"></script>
+</body>
+
+</html>
